@@ -1,0 +1,8 @@
+**/AppData/**
+**/AppData/Local/**
+**/AppData/Local/Google/**
+**/AppData/Local/Google/Chrome/**
+**/node_modules/**
+**/.git/**
+*.log
+*.lock

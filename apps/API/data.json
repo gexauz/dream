@@ -1,0 +1,212 @@
+{
+  "clients": [
+  {
+    "id": 1,
+    "name": "Karthik Enterprises",
+    "email": "karthik@enterprises.com",
+    "phone": "9876543201",
+    "whatsapp": "9876543201",
+    "type": "Company",
+    "status": "Active",
+    "created_at": "2025-06-20",
+    "address": "No. 10, Mount Road, Chennai, Tamil Nadu - 600002"
+  },
+  {
+    "id": 2,
+    "name": "Priya Kumar",
+    "email": "priya.kumar@gmail.com",
+    "phone": "9876543202",
+    "whatsapp": "9876543202",
+    "type": "Individual",
+    "status": "Inactive",
+    "created_at": "2025-06-20",
+    "address": "12A, Gandhipuram Main Street, Coimbatore, Tamil Nadu - 641012"
+  },
+  {
+    "id": 3,
+    "name": "Velavan Builders",
+    "email": "info@velavanbuilders.in",
+    "phone": "9876543203",
+    "whatsapp": "9876543203",
+    "type": "Company",
+    "status": "Active",
+    "created_at": "2025-06-20",
+    "address": "45B, Anna Salai, Madurai, Tamil Nadu - 625002"
+  },
+  {
+    "id": 4,
+    "name": "Meena Suresh",
+    "email": "meena.suresh@gmail.com",
+    "phone": "9876543204",
+    "whatsapp": "9876543204",
+    "type": "Individual",
+    "status": "Inactive",
+    "created_at": "2025-06-20",
+    "address": "22, Rockfort Street, Tiruchirappalli, Tamil Nadu - 620002"
+  },
+  {
+    "id": 5,
+    "name": "Anand Tech Solutions",
+    "email": "contact@anandtech.in",
+    "phone": "9876543205",
+    "whatsapp": "9876543205",
+    "type": "Company",
+    "status": "Active",
+    "created_at": "2025-06-20",
+    "address": "33, VOC Road, Salem, Tamil Nadu - 636001"
+  },
+  {
+    "id": 6,
+    "name": "Revathi Gopal",
+    "email": "revathi.gopal@yahoo.com",
+    "phone": "9876543206",
+    "whatsapp": "9876543206",
+    "type": "Individual",
+    "status": "Active",
+    "created_at": "2025-06-20",
+    "address": "5, North Street, Tirunelveli, Tamil Nadu - 627001"
+  },
+  {
+    "id": 7,
+    "name": "Suresh Furniture Mart",
+    "email": "suresh@furnitures.com",
+    "phone": "9876543207",
+    "whatsapp": "9876543207",
+    "type": "Company",
+    "status": "Inactive",
+    "created_at": "2025-06-20",
+    "address": "88, Theni Main Road, Dindigul, Tamil Nadu - 624001"
+  },
+  {
+    "id": 8,
+    "name": "Lakshmi Ramesh",
+    "email": "lakshmi.ramesh@gmail.com",
+    "phone": "9876543208",
+    "whatsapp": "9876543208",
+    "type": "Individual",
+    "status": "Active",
+    "created_at": "2025-06-20",
+    "address": "7, Kamaraj Nagar, Erode, Tamil Nadu - 638011"
+  },
+  {
+    "id": 9,
+    "name": "Senthil Construction",
+    "email": "contact@senthilconstructs.com",
+    "phone": "9876543209",
+    "whatsapp": "9876543209",
+    "type": "Company",
+    "status": "Active",
+    "created_at": "2025-06-20",
+    "address": "19, Old Bus Stand Road, Vellore, Tamil Nadu - 632001"
+  },
+  {
+    "id": 10,
+    "name": "Deepa Narayanan",
+    "email": "deepa.narayanan@gmail.com",
+    "phone": "9876543210",
+    "whatsapp": "9876543210",
+    "type": "Individual",
+    "status": "Inactive",
+    "created_at": "2025-06-20",
+    "address": "2, Beach Road, Tuticorin, Tamil Nadu - 628001"
+  }
+]
+,
+  "companies": [
+    { "id": 1, "company_name": "Alpha Pvt Ltd", "company_mobile": "9000000001", "company_whatsapp": "9000000001", "company_email": "alpha@company.com", "company_address": "Address 1", "gst_number": "GST001", "logo": "", "website": "https://alpha.com", "created_at": "2025-06-20", "updated_at": "2025-06-20" },
+    { "id": 2, "company_name": "Beta Ltd", "company_mobile": "9000000002", "company_whatsapp": "9000000002", "company_email": "beta@company.com", "company_address": "Address 2", "gst_number": "GST002", "logo": "", "website": "https://beta.com", "created_at": "2025-06-20", "updated_at": "2025-06-20" },
+    { "id": 3, "company_name": "Gamma Inc", "company_mobile": "9000000003", "company_whatsapp": "9000000003", "company_email": "gamma@company.com", "company_address": "Address 3", "gst_number": "GST003", "logo": "", "website": "https://gamma.com", "created_at": "2025-06-20", "updated_at": "2025-06-20" },
+    { "id": 4, "company_name": "Delta Corp", "company_mobile": "9000000004", "company_whatsapp": "9000000004", "company_email": "delta@company.com", "company_address": "Address 4", "gst_number": "GST004", "logo": "", "website": "https://delta.com", "created_at": "2025-06-20", "updated_at": "2025-06-20" },
+    { "id": 5, "company_name": "Epsilon Group", "company_mobile": "9000000005", "company_whatsapp": "9000000005", "company_email": "epsilon@company.com", "company_address": "Address 5", "gst_number": "GST005", "logo": "", "website": "https://epsilon.com", "created_at": "2025-06-20", "updated_at": "2025-06-20" }
+  ],
+  "projects": [
+    { "id": 1, "client_id": 1, "name": "Project Alpha", "description": "Alpha Description", "type": "Residential", "start_date": "2025-06-01", "closing_date": "2025-12-31", "created_at": "2025-06-20" },
+    { "id": 2, "client_id": 2, "name": "Project Beta", "description": "Beta Description", "type": "Commercial", "start_date": "2025-06-02", "closing_date": "2025-11-30", "created_at": "2025-06-20" },
+    { "id": 3, "client_id": 3, "name": "Project Gamma", "description": "Gamma Description", "type": "Residential", "start_date": "2025-06-03", "closing_date": "2025-10-31", "created_at": "2025-06-20" },
+    { "id": 4, "client_id": 4, "name": "Project Delta", "description": "Delta Description", "type": "Commercial", "start_date": "2025-06-04", "closing_date": "2025-09-30", "created_at": "2025-06-20" },
+    { "id": 5, "client_id": 5, "name": "Project Epsilon", "description": "Epsilon Description", "type": "Residential", "start_date": "2025-06-05", "closing_date": "2025-08-31", "created_at": "2025-06-20" }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "project_id": 1,
+      "name": "Design",
+      "description": "Initial Design Phase",
+      "hours": 12,
+      "assigned_to": "John",
+      "duration_days": 3,
+      "task_date": "2025-06-21",
+      "created_at": "2025-06-20",
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "project_id": 1,
+      "name": "Development",
+      "description": "Core Development",
+      "hours": 40,
+      "assigned_to": "Alice",
+      "duration_days": 7,
+      "task_date": "2025-06-22",
+      "created_at": "2025-06-20",
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "project_id": 2,
+      "name": "Testing",
+      "description": "QA Testing",
+      "hours": 24,
+      "assigned_to": "Bob",
+      "duration_days": 4,
+      "task_date": "2025-06-23",
+      "created_at": "2025-06-20",
+      "priority": "normal"
+    },
+    {
+      "id": 4,
+      "project_id": 3,
+      "name": "Deployment",
+      "description": "Final Deployment",
+      "hours": 10,
+      "assigned_to": "Carol",
+      "duration_days": 2,
+      "task_date": "2025-06-24",
+      "created_at": "2025-06-20",
+      "priority": "high"
+    },
+    {
+      "id": 5,
+      "project_id": 4,
+      "name": "Review",
+      "description": "Client Review",
+      "hours": 6,
+      "assigned_to": "Dave",
+      "duration_days": 1,
+      "task_date": "2025-06-25",
+      "created_at": "2025-06-20",
+      "priority": "low"
+    }
+  ],
+  "invoices": [
+    { "id": 1, "project_id": 1, "to_company_id": 1, "from_company_id": 2, "invoice_no": "INV-1001", "sub_total": 10000, "total": 11800, "tax": 1800, "invoice_date": "2025-06-20", "created_at": "2025-06-20" },
+    { "id": 2, "project_id": 2, "to_company_id": 2, "from_company_id": 3, "invoice_no": "INV-1002", "sub_total": 20000, "total": 23600, "tax": 3600, "invoice_date": "2025-06-21", "created_at": "2025-06-20" },
+    { "id": 3, "project_id": 3, "to_company_id": 3, "from_company_id": 4, "invoice_no": "INV-1003", "sub_total": 30000, "total": 35400, "tax": 5400, "invoice_date": "2025-06-22", "created_at": "2025-06-20" },
+    { "id": 4, "project_id": 4, "to_company_id": 4, "from_company_id": 5, "invoice_no": "INV-1004", "sub_total": 15000, "total": 17700, "tax": 2700, "invoice_date": "2025-06-23", "created_at": "2025-06-20" },
+    { "id": 5, "project_id": 5, "to_company_id": 5, "from_company_id": 1, "invoice_no": "INV-1005", "sub_total": 25000, "total": 29500, "tax": 4500, "invoice_date": "2025-06-24", "created_at": "2025-06-20" }
+  ],
+  "payments": [
+    { "id": 1, "invoice_id": 1, "amount_paid": 5000, "payment_date": "2025-06-21", "payment_mode": "UPI", "remarks": "Advance", "created_at": "2025-06-20" },
+    { "id": 2, "invoice_id": 2, "amount_paid": 10000, "payment_date": "2025-06-22", "payment_mode": "Cash", "remarks": "Partial", "created_at": "2025-06-20" },
+    { "id": 3, "invoice_id": 3, "amount_paid": 15000, "payment_date": "2025-06-23", "payment_mode": "UPI", "remarks": "Installment", "created_at": "2025-06-20" },
+    { "id": 4, "invoice_id": 4, "amount_paid": 20000, "payment_date": "2025-06-24", "payment_mode": "Bank", "remarks": "Final", "created_at": "2025-06-20" },
+    { "id": 5, "invoice_id": 5, "amount_paid": 12000, "payment_date": "2025-06-25", "payment_mode": "Cash", "remarks": "Pending", "created_at": "2025-06-20" }
+  ],
+  "invoiceItems": [
+    { "id": 1, "invoice_id": 1, "serial_no": 1, "item_name": "Design Service", "description": "UI/UX Design", "quantity": 1, "price": 5000, "created_at": "2025-06-20" },
+    { "id": 2, "invoice_id": 2, "serial_no": 1, "item_name": "Development", "description": "Website Development", "quantity": 2, "price": 10000, "created_at": "2025-06-20" },
+    { "id": 3, "invoice_id": 3, "serial_no": 1, "item_name": "Testing", "description": "Software Testing", "quantity": 1, "price": 15000, "created_at": "2025-06-20" },
+    { "id": 4, "invoice_id": 4, "serial_no": 1, "item_name": "Deployment", "description": "App Deployment", "quantity": 1, "price": 20000, "created_at": "2025-06-20" },
+    { "id": 5, "invoice_id": 5, "serial_no": 1, "item_name": "Consultation", "description": "IT Consultation", "quantity": 1, "price": 12000, "created_at": "2025-06-20" }
+  ]
+}

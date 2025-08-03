@@ -1,0 +1,19 @@
+{
+  "name": "apps",
+  "slug": "apps",
+  "extra": {
+    "eas": {
+      "projectId": "e86d24a0-cfc0-4205-8d7d-07c80ef8c5b2"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.gexauz.apps"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e86d24a0-cfc0-4205-8d7d-07c80ef8c5b2"
+      }
+    }
+  }
+}
